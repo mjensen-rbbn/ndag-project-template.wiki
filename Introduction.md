@@ -8,4 +8,4 @@ Some of the tools in this set are pretty specific to Ribbon. For example, we pro
 
 Some tools are more generic. For example, we provide helper scripts to label a release or rebuild from a release label.
 
-The tools are developed in Python or standard shell scripts. These *should* work on Linux, MacOS and Windows machines using [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) using bash or zsh with Python3 installed.
+The tools are developed in Python or standard shell scripts. These *should* work on Linux, MacOS and Windows machines using [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). There are no plans to port the tools to native Windows to run under the command prompt or Powershell. The shell scripts should work correctly under bash or zsh. The python scripts and packages require Python3 to be installed.
